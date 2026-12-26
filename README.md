@@ -40,10 +40,10 @@ Client (Browser/curl)
 ### Install & Run
 
 ```bash
-git clone https://github.com/your-username/sse-llm-stream
-cd sse-llm-stream
+git clone https://github.com/abhishekguha95/llm-sse-stream
+cd llm-sse-stream
 npm install
-node server.js
+node app.js
 ```
 
 Server starts at `http://localhost:3000`
